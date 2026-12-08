@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Action items and progress update, 8 December 2026.">
+<title>8 December Progress Update</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a formal meeting brief, laid out like a corporate project-status report
+   IDEA the company status report: a contents rail with a status light per item, then each item as a numbered report section with its evidence
+   PICTURE cover photo of the robots in the warehouse beside the summary; each section carries its own photos, video, plant cards or land cards
+   COLOUR light grey page, white report sheets, navy header with a safety-yellow rule, green, amber and red status lights
+   TYPE IBM Plex Sans, IBM Plex Mono for item numbers and figures
+   LAYOUT laptop: navy header with summary and cover photo, key figures across, then contents rail left and sections right; phone: header, photo, figures 2x2, contents chips, sections */
+:root{color-scheme:light dark;--bg:light-dark(#eef1f4,#12161b);--surface:light-dark(#ffffff,#1b2128);--ink:light-dark(#17202b,#e6eaef);--muted:light-dark(#5b6673,#9aa6b3);--rule:light-dark(#dce1e6,#2c343d);--chip:light-dark(#f3f5f7,#232a32);--navy:light-dark(#17304f,#0e1d31);--link:light-dark(#1f4e79,#8fbbe6);--navy-muted:#b7c4d3;--safety:#f2c230;--on-safety:#1b2430;--ok:light-dark(#1d7448,#6fd39c);--ok-bg:light-dark(#e3f1e8,#173426);--prog:light-dark(#8f5c00,#f1c56b);--prog-bg:light-dark(#fbefd4,#3a2f15);--pend:light-dark(#b8322a,#ff8a80);--pend-bg:light-dark(#fbe5e3,#3b1f1d);--shade:#0b0f14;--sans:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.6 var(--sans);overflow-x:clip}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--navy);z-index:40}
+h1,h2,h3{margin:0;text-wrap:balance}
+p{margin:0}
+a{color:var(--link)}
+:focus-visible{outline:3px solid var(--safety);outline-offset:3px}
+.g{padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1280px;margin:0 auto}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--navy);color:#fff;border-bottom:3px solid var(--safety)}
+.bar .in{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700;font-size:15.5px;color:#fff;text-decoration:none}
+.brand i{width:12px;height:12px;background:var(--safety);transform:rotate(45deg);flex:none}
+.bar time{font-size:14px;color:var(--navy-muted);white-space:nowrap}
+.head{background:var(--navy);color:#fff;padding-block:40px 104px}
+.head .in{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;align-items:center}
+.head h1{font:600 clamp(30px,3.3vw,42px)/1.12 var(--sans);letter-spacing:-.015em}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 18px}
+.meta span{font-size:13px;font-weight:600;padding:5px 10px;border-radius:6px;background:rgba(255,255,255,.1);color:#e3eaf2}
+.sum{font-size:16.5px;line-height:1.65;color:#d3dce7;max-width:62ch}
+.cover{margin:0;position:relative;border-radius:10px;overflow:hidden;aspect-ratio:4/3;background:#0b1626;box-shadow:0 0 0 1px rgba(255,255,255,.14)}
+.cover img{width:100%;height:100%;object-fit:cover;display:block}
+.cover figcaption{position:absolute;left:12px;bottom:12px;background:rgba(9,18,30,.8);color:#fff;font-size:13px;font-weight:500;padding:5px 10px;border-radius:6px}
+.kpis{margin-top:-68px;position:relative}
+.kpis .in{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.kpi{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:18px 20px;box-shadow:0 1px 2px rgba(16,28,46,.06),0 8px 20px rgba(16,28,46,.07);text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:3px}
+a.kpi:hover{border-color:var(--link)}
+.kpi small{font-size:13px;font-weight:600;color:var(--muted)}
+.kpi b{font:600 34px/1.15 var(--sans);letter-spacing:-.01em;font-variant-numeric:tabular-nums}
+.kpi b em{font-style:normal;font-size:20px;color:var(--muted);font-weight:500}
+.kpi span{font-size:13.5px;color:var(--muted);line-height:1.4}
+.layout{display:grid;grid-template-columns:244px minmax(0,1fr);gap:28px;align-items:start;padding-block:28px 56px}
+.toc{position:sticky;top:calc(76px + env(safe-area-inset-top,0px));background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:12px 8px}
+.toc h2{font-size:12.5px;font-weight:600;color:var(--muted);margin:4px 10px 8px}
+.toc a{display:grid;grid-template-columns:20px minmax(0,1fr) 9px;gap:8px;align-items:center;padding:7px 10px;border-radius:7px;text-decoration:none;color:var(--ink);font-size:14px;line-height:1.3}
+.toc a .n{font:600 12px var(--mono);color:var(--muted)}
+.toc a:hover{background:var(--chip)}
+.toc a[aria-current="true"]{background:var(--navy);color:#fff}.toc a[aria-current="true"] .n{color:var(--navy-muted)}
+.dot{width:9px;height:9px;border-radius:50%;display:inline-block;flex:none}
+.dot.ok{background:var(--ok)}.dot.prog{background:var(--prog)}.dot.pend{background:var(--pend)}
+.toc hr{border:0;border-top:1px solid var(--rule);margin:8px 10px}
+.key{display:flex;flex-direction:column;gap:5px;font-size:12.5px;color:var(--muted);padding:2px 10px 4px}
+.key span{display:flex;align-items:center;gap:8px}
+.main{display:flex;flex-direction:column;gap:18px}
+.sec{background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:24px 28px 28px}
+.sh{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding-bottom:16px;margin-bottom:18px;border-bottom:1px solid var(--rule)}
+.num{width:34px;height:34px;border-radius:8px;background:var(--navy);color:#fff;display:grid;place-items:center;font:600 15px var(--mono);flex:none}
+.sh h2{font:600 21px/1.25 var(--sans);letter-spacing:-.01em;flex:1 1 auto}
+.st{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;padding:4px 10px;border-radius:6px;white-space:nowrap}
+.st::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.st.ok{background:var(--ok-bg);color:var(--ok)}.st.prog{background:var(--prog-bg);color:var(--prog)}.st.pend{background:var(--pend-bg);color:var(--pend)}
+.pts{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;max-width:80ch}
+.pts li::marker{color:var(--muted)}
+.lab{font-size:13.5px;font-weight:600;color:var(--muted);margin:22px 0 10px;display:flex;justify-content:space-between;gap:12px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.lh{font-size:15px;font-weight:600;display:flex;align-items:center;gap:8px;padding-bottom:8px;border-bottom:2px solid var(--ok)}
+.lh.p{border-bottom-color:var(--pend)}
+.chk{list-style:none;margin:0;padding:0}
+.chk li{display:grid;grid-template-columns:20px minmax(0,1fr);gap:8px;padding:9px 0;border-bottom:1px solid var(--rule);font-size:14.5px;line-height:1.45}
+.chk li::before{content:"✓";font-weight:700;color:var(--ok)}
+.chk.p li::before{content:"";width:10px;height:10px;margin-top:6px;border-radius:50%;border:2px solid var(--pend)}
+.nextbox{margin-top:22px;background:var(--navy);color:#fff;border-radius:8px;padding:16px 20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 18px;align-items:baseline}
+.nextbox b{color:var(--safety);font-size:14px;white-space:nowrap}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.tile{position:relative;display:block;width:100%;aspect-ratio:4/3;border:0;padding:0;border-radius:8px;overflow:hidden;background:var(--chip);cursor:pointer;color:#fff;font:inherit}
+.tile img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease}
+.tile:hover img{transform:scale(1.04)}
+.cap{position:absolute;left:8px;bottom:8px;max-width:calc(100% - 16px);background:rgba(9,18,30,.8);color:#fff;font-size:12px;font-weight:500;line-height:1.3;padding:4px 8px;border-radius:5px;text-align:left}
+.play{position:absolute;left:50%;top:50%;width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:var(--safety);box-shadow:0 2px 10px rgba(0,0,0,.3);transition:transform .2s ease}
+.play::after{content:"";position:absolute;left:20px;top:15px;border-left:16px solid var(--on-safety);border-top:11px solid transparent;border-bottom:11px solid transparent}
+.tile:hover .play,.pv:hover .play{transform:scale(1.08)}
+.tile.sim{aspect-ratio:848/400;max-width:760px;background:var(--shade)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));counter-reset:s;max-width:760px}
+.step{position:relative;padding:36px 16px 0 0;counter-increment:s;font-size:14px;line-height:1.4}
+.step::before{content:counter(s);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;border:2px solid var(--rule);background:var(--surface);display:grid;place-items:center;font:600 12px var(--mono);color:var(--muted);z-index:1}
+.step:not(:last-child)::after{content:"";position:absolute;left:30px;right:6px;top:12px;height:2px;background:var(--rule)}
+.step.now::before{border-color:var(--prog);background:var(--prog);color:#fff}
+.step b{display:block;font-weight:600}
+.step small{color:var(--muted);font-size:13px}
+.step.now small{color:var(--prog);font-weight:600}
+.plants{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.plant{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1fr);border:1px solid var(--rule);border-radius:10px;overflow:hidden;text-decoration:none;color:var(--ink);background:var(--surface);transition:border-color .2s ease}
+.plant:hover{border-color:var(--link)}
+.pimg{position:relative;display:block;background:var(--chip);min-height:100%}
+.pimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pb{display:flex;flex-direction:column;gap:4px;padding:14px 16px 14px}
+.ploc{font-size:12.5px;font-weight:600;color:var(--muted)}
+.pname{font-size:16.5px;font-weight:600;line-height:1.3}
+.pind{font-size:13px;font-weight:600;color:var(--link)}
+.pdesc{font-size:13.5px;line-height:1.45;color:var(--muted);margin-top:2px}
+.pfig{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;border-top:1px solid var(--rule);margin-top:10px;padding-top:9px}
+.pfig span{display:flex;flex-direction:column;font-size:12px;color:var(--muted);line-height:1.3}
+.pfig b{font:600 18px/1.2 var(--mono);color:var(--ink)}
+.pgo{font-size:13.5px;font-weight:600;color:var(--link);margin-top:8px}
+.plant:hover .pgo{text-decoration:underline;text-underline-offset:3px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px;align-items:center;font-size:14px;color:var(--muted)}
+.tags span{background:var(--chip);border:1px solid var(--rule);color:var(--ink);font-size:13.5px;font-weight:500;padding:4px 11px;border-radius:6px}
+.plots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.plot{border:1px solid var(--rule);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;background:var(--surface)}
+.pv{position:relative;display:block;width:100%;aspect-ratio:16/10;border:0;padding:0;background:#000;cursor:pointer;overflow:hidden}
+.pv img{width:100%;height:100%;object-fit:cover;display:block}
+.pv.tall img{object-position:50% 20%}
+.pd{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto 1fr;gap:14px 18px;padding:18px 20px 20px;text-decoration:none;color:var(--ink);flex:1}
+.pt{display:flex;gap:10px;align-items:flex-start}
+.pt .num{width:28px;height:28px;font-size:13px;border-radius:7px}
+.pt h3{font-size:17px;font-weight:600;line-height:1.3}
+.pd:hover .pt h3{color:var(--link);text-decoration:underline;text-underline-offset:3px}
+.pt p{font-size:14px;color:var(--muted);margin-top:3px}
+.acre{grid-column:1;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.acre b{font:600 36px/1 var(--sans);color:var(--ok);font-variant-numeric:tabular-nums}
+.acre span{font-weight:600}
+.acre small{flex-basis:100%;font-size:13px;color:var(--muted)}
+.g9{grid-column:2;grid-row:1/3;display:grid;grid-template-columns:repeat(3,20px);grid-auto-rows:20px;gap:3px;align-self:start}
+.g9 i{border-radius:3px;background:var(--ok)}.g9 i.e{background:transparent;border:1.5px dashed var(--muted)}
+.g9 em{grid-column:1/-1;font-style:normal;font-size:11.5px;color:var(--muted);white-space:nowrap;margin-top:2px}
+.mapbtn{grid-column:1/-1;align-self:end;display:flex;align-items:center;justify-content:center;gap:9px;background:var(--navy);color:#fff;font-weight:600;font-size:14.5px;padding:11px 16px;border-radius:8px}
+.pd:hover .mapbtn{background:var(--link)}
+.pin{width:11px;height:11px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--safety);flex:none}
+.foot{padding-block:22px 34px;font-size:13.5px;color:var(--muted);border-top:1px solid var(--rule)}
+.foot .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px}
+dialog{border:0;padding:0;background:var(--shade);color:#fff;width:min(1100px,calc(100% - 24px));max-width:none;max-height:calc(100% - 24px);border-radius:12px;overflow:hidden}
+dialog::backdrop{background:rgba(6,9,13,.85)}
+.lbw{display:grid;grid-template-columns:56px minmax(0,1fr) 56px;grid-template-rows:auto minmax(0,1fr) auto;height:min(calc(100svh - 24px),860px)}
+.lbtop{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;padding:10px 12px 6px 20px;font-size:14px;color:#c9ced3}
+.stage{grid-column:2;display:grid;place-items:center;min-height:0}
+.stage img,.stage video{max-width:100%;max-height:100%;display:block;border-radius:6px;background:#000}
+.lbcap{grid-column:1/-1;padding:10px 20px 18px;font-size:15px;text-align:center}
+.nav,.x{border:0;background:rgba(255,255,255,.12);color:#fff;border-radius:50%;width:44px;height:44px;font-size:22px;line-height:1;cursor:pointer;align-self:center;justify-self:center}
+.nav:hover,.x:hover{background:rgba(255,255,255,.24)}
+@media(max-width:1100px){.layout{grid-template-columns:minmax(0,1fr);gap:16px}.toc{position:static;display:flex;gap:6px;overflow-x:auto;padding:8px;scrollbar-width:thin}.toc h2,.toc hr,.key{display:none}.toc a{flex:none;grid-template-columns:auto auto auto;white-space:nowrap}}
+@media(max-width:860px){.head{padding-block:28px 96px}.head .in{grid-template-columns:1fr;gap:24px}.kpis .in{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.plants,.plots{grid-template-columns:1fr}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.sec{padding:18px 16px 20px}.two{grid-template-columns:1fr}.steps{grid-template-columns:1fr;gap:16px}.step{padding:2px 0 0 40px}.step:not(:last-child)::after{left:12px;top:30px;bottom:-14px;right:auto;width:2px;height:auto}.plant{grid-template-columns:112px minmax(0,1fr)}.pdesc{display:none}.kpi{padding:14px 14px}.kpi b{font-size:28px}.nextbox{grid-template-columns:1fr}.lbw{grid-template-columns:40px minmax(0,1fr) 40px}.nav{width:36px;height:36px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile img,.play{transition:none}}
+</style>
+<style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}[hidden]{display:none!important}</style>
+</head>
+<body>
+<div class="bar g"><div class="in"><a class="brand" href="#top"><i></i>Progress Update</a><time datetime="2026-12-08">Tuesday, 8 December 2026</time></div></div>
+
+<header class="head g" id="top">
+  <div class="in">
+    <div>
+      <h1>Action Items and Progress Update</h1>
+      <div class="meta"><span>8 action items</span><span>5 of 9 status points complete</span><span>Status for this meeting</span></div>
+      <p class="sum">10 FANUC robots have been shifted to the Yeemak warehouse and robot transportation is complete. The automation process is due within 2 days, followed by budget confirmation and the detailed estimate. Factory closure details, the European business visit and the evaluation of two land sites around Auroville remain open.</p>
+    </div>
+    <figure class="cover"><img src="robots-warehouse-b.jpg" alt="FANUC robots and a controller cabinet in the warehouse"><figcaption>FANUC robots at the Yeemak warehouse</figcaption></figure>
+  </div>
+</header>
+
+<section class="kpis g" aria-label="Key figures">
+  <div class="in">
+    <a class="kpi" href="#s1"><small>Robots shifted</small><b>10</b><span>FANUC robots now at the Yeemak warehouse</span></a>
+    <a class="kpi" href="#summary"><small>Overall status</small><b>5 <em>of 9</em></b><span>Status points completed</span></a>
+    <a class="kpi" href="#s3"><small>Auction opportunities</small><b>4</b><span>Plants received for review</span></a>
+    <a class="kpi" href="#s8"><small>Land identified</small><b>2</b><span>Sites around Auroville, 9 and 7 acres</span></a>
+  </div>
+</section>
+
+<div class="g"><div class="in layout">
+  <nav class="toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <a href="#summary"><span class="n">–</span><span>Overall status</span><span></span></a>
+    <hr>
+    <a href="#s1"><span class="n">1</span><span>FANUC robot movement</span><i class="dot ok"></i></a>
+    <a href="#s2"><span class="n">2</span><span>Automation projects and budget</span><i class="dot prog"></i></a>
+    <a href="#s3"><span class="n">3</span><span>Factory auction opportunities</span><i class="dot ok"></i></a>
+    <a href="#s4"><span class="n">4</span><span>Factory closure and shutdown</span><i class="dot pend"></i></a>
+    <a href="#s5"><span class="n">5</span><span>European business coordination</span><i class="dot ok"></i></a>
+    <a href="#s6"><span class="n">6</span><span>European business visit</span><i class="dot pend"></i></a>
+    <a href="#s7"><span class="n">7</span><span>Land purchase opportunities</span><i class="dot prog"></i></a>
+    <a href="#s8"><span class="n">8</span><span>Land around Auroville</span><i class="dot prog"></i></a>
+    <hr>
+    <div class="key"><span><i class="dot ok"></i>Completed or received</span><span><i class="dot prog"></i>In progress</span><span><i class="dot pend"></i>Pending or to discuss</span></div>
+  </nav>
+
+  <main class="main">
+    <section class="sec" id="summary" aria-labelledby="h-sum">
+      <div class="sh"><h2 id="h-sum">Overall status</h2><span class="st ok">5 completed</span><span class="st pend">4 pending or in progress</span></div>
+      <div class="two">
+        <div><h3 class="lh">Completed</h3><ul class="chk">
+          <li>10 FANUC robots shifted to Yeemak warehouse</li>
+          <li>Connected with multiple automation channel partners</li>
+          <li>Received 4 factory auction opportunities</li>
+          <li>European coordination completed</li>
+          <li>Identified 2 potential land opportunities around Auroville</li></ul></div>
+        <div><h3 class="lh p">Pending or in progress</h3><ul class="chk p">
+          <li>Finalisation of automation process and budget</li>
+          <li>Request factory closure details from Mr. Vanji</li>
+          <li>Discussion on the next European business visit</li>
+          <li>Evaluation of identified land opportunities</li></ul></div>
+      </div>
+      <div class="nextbox"><b>Next step</b><p>Discuss the pending activities with the concerned stakeholders and proceed with further execution.</p></div>
+    </section>
+
+    <section class="sec" id="s1" aria-labelledby="h1s">
+      <div class="sh"><span class="num">1</span><h2 id="h1s">FANUC robot movement</h2><span class="st ok">Completed</span></div>
+      <ul class="pts"><li>10 FANUC robots have been successfully shifted to the Yeemak warehouse.</li><li>Robot transportation has been completed.</li></ul>
+      <p class="lab"><span>Site photos and video</span><span>Tap to view full size</span></p>
+      <div class="gal">
+        <button class="tile" data-g="robots" data-i="0" aria-label="Play the warehouse walk-through video, 49 seconds"><img src="robots-yeemak.jpg" alt="" loading="lazy"><span class="play"></span><span class="cap">Warehouse walk-through, 0:49</span></button>
+        <button class="tile" data-g="robots" data-i="1" aria-label="Open photo: robots on pallets"><img src="robots-warehouse-a.jpg" alt="" loading="lazy"><span class="cap">Stored on pallets</span></button>
+        <button class="tile" data-g="robots" data-i="2" aria-label="Open photo: robots with a controller cabinet"><img src="robots-warehouse-b.jpg" alt="" loading="lazy"><span class="cap">Robots with a controller</span></button>
+        <button class="tile" data-g="robots" data-i="3" aria-label="Open photo: robots strapped for transport"><img src="robots-truck.jpg" alt="" loading="lazy"><span class="cap">Strapped for transport</span></button>
+        <button class="tile" data-g="robots" data-i="4" aria-label="Open photo: crane over the truck"><img src="robots-crane-truck.jpg" alt="" loading="lazy"><span class="cap">Crane over the truck</span></button>
+        <button class="tile" data-g="robots" data-i="5" aria-label="Open photo: cabinet on the crane hook"><img src="robots-crane-lift.jpg" alt="" loading="lazy"><span class="cap">Cabinet on the crane hook</span></button>
+        <button class="tile" data-g="robots" data-i="6" aria-label="Open photo: controller cabinets and cable sets"><img src="robots-controllers.jpg" alt="" loading="lazy"><span class="cap">Controllers and cable sets</span></button>
+        <button class="tile" data-g="robots" data-i="7" aria-label="Open photo: robot and controllers on the truck"><img src="robots-truck-side.jpg" alt="" loading="lazy"><span class="cap">Robot and controllers on the truck</span></button>
+      </div>
+    </section>
+
+    <section class="sec" id="s2" aria-labelledby="h2s">
+      <div class="sh"><span class="num">2</span><h2 id="h2s">Automation projects and budget</h2><span class="st prog">In progress</span></div>
+      <ul class="pts"><li>Connected with multiple channel partners for automation projects.</li><li>Technical discussions and process finalisation are in progress.</li><li>The process is expected to be finalised within 2 days, followed by budget confirmation and submission of the detailed estimate.</li></ul>
+      <p class="lab"><span>Timeline</span></p>
+      <div class="steps" aria-label="Automation project steps">
+        <div class="step now"><b>Process finalisation</b><small>Expected within 2 days</small></div>
+        <div class="step"><b>Budget confirmation</b><small>After the process is final</small></div>
+        <div class="step"><b>Detailed estimate</b><small>Submitted with the budget</small></div>
+      </div>
+      <p class="lab"><span>Project simulation</span></p>
+      <button class="tile sim" data-g="auto" data-i="0" aria-label="Play the robotic spot welding simulation video, 2 minutes 9 seconds"><img src="automation-simulation.jpg" alt="" loading="lazy"><span class="play"></span><span class="cap">Robotic spot welding of an electrical box, 3D simulation, 2:09</span></button>
+    </section>
+
+    <section class="sec" id="s3" aria-labelledby="h3s">
+      <div class="sh"><span class="num">3</span><h2 id="h3s">Factory auction opportunities</h2><span class="st ok">Received</span></div>
+      <ul class="pts"><li>Details of 4 factory auction opportunities have been received.</li><li>The details are available for further review and evaluation.</li></ul>
+      <p class="lab"><span>Plant overviews</span><span>Each opens in the Plant Machinery Portal</span></p>
+      <div class="plants">
+        <a class="plant" href="https://claude.ai/artifact/CJ5uC4E4SZDx7NGfMuMb9Y#f0" target="_blank" rel="noopener"><span class="pimg"><img src="plant-bordon.jpg" alt="" loading="lazy"></span><span class="pb"><span class="ploc">Bordon, United Kingdom</span><span class="pname">SMT &amp; Test Plant</span><span class="pind">SMT and electronics test</span><span class="pdesc">Two SMT lines (Europlacer and Assembleon), 3D AOI, X-ray counting, wave soldering, rework, component stores and a test lab.</span><span class="pfig"><span><b>6</b>halls</span><span><b>9</b>lines</span><span><b>30</b>lots</span></span><span class="pgo">Open plant overview ↗</span></span></a>
+        <a class="plant" href="https://claude.ai/artifact/CJ5uC4E4SZDx7NGfMuMb9Y#f1" target="_blank" rel="noopener"><span class="pimg"><img src="plant-electronics.jpg" alt="" loading="lazy"></span><span class="pb"><span class="ploc">Slovakia</span><span class="pname">Electronics &amp; Display Plant</span><span class="pind">Display electronics, SMT and molding</span><span class="pdesc">SMT lines, injection molding, LED module lines, IC programming, test and quality labs, robot cells and packing.</span><span class="pfig"><span><b>12</b>halls</span><span><b>40</b>lines</span><span><b>527</b>lots</span></span><span class="pgo">Open plant overview ↗</span></span></a>
+        <a class="plant" href="https://claude.ai/artifact/CJ5uC4E4SZDx7NGfMuMb9Y#f2" target="_blank" rel="noopener"><span class="pimg"><img src="plant-refrigerator.jpg" alt="" loading="lazy"></span><span class="pb"><span class="ploc">Jászberény, Hungary</span><span class="pname">Refrigerator Manufacturing Plant</span><span class="pind">Domestic refrigerators, about 440,000 a year</span><span class="pdesc">Panel forming, extrusion and liner thermoforming, evaporators, powder coating, cabinet and door foaming, and packing.</span><span class="pfig"><span><b>5</b>halls</span><span><b>14</b>lines</span><span><b>31</b>lots</span></span><span class="pgo">Open plant overview ↗</span></span></a>
+        <a class="plant" href="https://claude.ai/artifact/CJ5uC4E4SZDx7NGfMuMb9Y#f3" target="_blank" rel="noopener"><span class="pimg"><img src="plant-press-hardening.jpg" alt="" loading="lazy"></span><span class="pb"><span class="ploc">Luleå, Sweden</span><span class="pname">Automotive Press Hardening Plant</span><span class="pind">Hot stamping of car body parts</span><span class="pdesc">Press hardening lines with furnaces, blanking, 3D laser trimming, shot blasting, CMM inspection and a full tool shop.</span><span class="pfig"><span><b>1</b>hall</span><span><b>4</b>lines</span><span><b>31</b>lots</span></span><span class="pgo">Open plant overview ↗</span></span></a>
+      </div>
+    </section>
+
+    <section class="sec" id="s4" aria-labelledby="h4s">
+      <div class="sh"><span class="num">4</span><h2 id="h4s">Factory closure and shutdown opportunities</h2><span class="st pend">Pending</span></div>
+      <ul class="pts"><li>Factory closure and shutdown details are yet to be received from Mr. Vanji.</li><li>The details will be requested during this meeting to explore potential machinery, equipment and factory acquisition opportunities.</li></ul>
+    </section>
+
+    <section class="sec" id="s5" aria-labelledby="h5s">
+      <div class="sh"><span class="num">5</span><h2 id="h5s">European business coordination</h2><span class="st ok">Completed</span></div>
+      <ul class="pts"><li>Coordination with Gopathy Sir's brother regarding European business communication and translation support has been completed.</li></ul>
+    </section>
+
+    <section class="sec" id="s6" aria-labelledby="h6s">
+      <div class="sh"><span class="num">6</span><h2 id="h6s">European business visit</h2><span class="st pend">To discuss</span></div>
+      <ul class="pts"><li>Further discussion is required to plan the upcoming European business visit.</li><li>Potential company visits, business meetings and collaboration opportunities will be discussed.</li></ul>
+      <div class="tags"><span>Company visits</span><span>Business meetings</span><span>Collaboration opportunities</span></div>
+    </section>
+
+    <section class="sec" id="s7" aria-labelledby="h7s">
+      <div class="sh"><span class="num">7</span><h2 id="h7s">Land purchase opportunities</h2><span class="st prog">Exploring</span></div>
+      <ul class="pts"><li>Land acquisition opportunities for factory setup and resort development are being explored.</li></ul>
+      <div class="tags"><span>Factory setup</span><span>Resort development</span></div>
+    </section>
+
+    <section class="sec" id="s8" aria-labelledby="h8s">
+      <div class="sh"><span class="num">8</span><h2 id="h8s">Land opportunities around Auroville</h2><span class="st prog">Under evaluation</span></div>
+      <ul class="pts"><li>Two potential land properties have been identified. Tap a video to see the site, or the details to open the location in Google Maps.</li></ul>
+      <p class="lab"><span>Properties</span></p>
+      <div class="plots">
+        <article class="plot">
+          <button class="pv tall" data-g="pauls" data-i="0" aria-label="Play the site video of the land opposite Paul's College of Nursing, 1 minute 11 seconds"><img src="land-pauls-college.jpg" alt="" loading="lazy"><span class="play"></span><span class="cap">Site video, 1:11</span></button>
+          <a class="pd" href="https://share.google/3cIhDWur3Mi7u3UcC" target="_blank" rel="noopener">
+            <div class="pt"><span class="num">i</span><div><h3>Paul's College of Nursing, near the New Bypass</h3><p>Opposite Paul's College of Nursing, near the New Bypass</p></div></div>
+            <div class="g9" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><em>1 acre each</em></div>
+            <div class="acre"><b>9</b><span>acres</span><small>About 3.64 hectares, or 900 cents</small></div>
+            <span class="mapbtn"><span class="pin"></span>Open location in Google Maps ↗</span>
+          </a>
+        </article>
+        <article class="plot">
+          <button class="pv" data-g="konni" data-i="0" aria-label="Play the site video of the land near Konnimedu, 32 seconds"><img src="land-konnimedu.jpg" alt="" loading="lazy"><span class="play"></span><span class="cap">Site video, 0:32</span></button>
+          <a class="pd" href="https://maps.app.goo.gl/jkrhyGRUGGF8kd6X8?g_st=ac" target="_blank" rel="noopener">
+            <div class="pt"><span class="num">ii</span><div><h3>Near Konnimedu</h3><p>Konnimedu, around Auroville</p></div></div>
+            <div class="g9" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="e"></i><i class="e"></i><em>1 acre each</em></div>
+            <div class="acre"><b>7</b><span>acres</span><small>About 2.83 hectares, or 700 cents</small></div>
+            <span class="mapbtn"><span class="pin"></span>Open location in Google Maps ↗</span>
+          </a>
+        </article>
+      </div>
+      <div class="tags">Both properties will be evaluated on <span>Location</span><span>Accessibility</span><span>Pricing</span><span>Development requirements</span></div>
+    </section>
+  </main>
+</div></div>
+
+<footer class="foot g"><div class="in"><span>Action items and progress update, 8 December 2026</span><span>Location links open Google Maps in a new tab</span></div></footer>
+
+<dialog id="lb" aria-label="Media viewer">
+  <div class="lbw">
+    <div class="lbtop"><span id="lb-count"></span><button class="x" id="lb-x" aria-label="Close">×</button></div>
+    <button class="nav" id="lb-prev" aria-label="Previous">‹</button>
+    <div class="stage" id="lb-stage"></div>
+    <button class="nav" id="lb-next" aria-label="Next">›</button>
+    <p class="lbcap" id="lb-cap"></p>
+  </div>
+</dialog>
+
+<script>
+{
+const G={
+  robots:[
+    {t:'video',src:'robots-yeemak.mp4',poster:'robots-yeemak.jpg',cap:'Walk-through of the robots in the Yeemak warehouse'},
+    {t:'img',src:'robots-warehouse-a.jpg',cap:'Robots on pallets in the warehouse'},
+    {t:'img',src:'robots-warehouse-b.jpg',cap:'Robots and a controller cabinet in the warehouse'},
+    {t:'img',src:'robots-truck.jpg',cap:'Robots strapped down on the truck for transport'},
+    {t:'img',src:'robots-crane-truck.jpg',cap:'Pick-and-carry crane positioned over the loaded truck'},
+    {t:'img',src:'robots-crane-lift.jpg',cap:'Controller cabinet rigged to the crane hook on the truck'},
+    {t:'img',src:'robots-controllers.jpg',cap:'Controller cabinets and cable sets being handled while the crane lifts a cabinet'},
+    {t:'img',src:'robots-truck-side.jpg',cap:'Robot and controller cabinets secured on the truck'}],
+  auto:[{t:'video',src:'automation-simulation.mp4',poster:'automation-simulation.jpg',cap:'Electrical box, robotic spot welding in 3D: automation project simulation'}],
+  pauls:[{t:'video',src:'land-pauls-college.mp4',poster:'land-pauls-college.jpg',cap:"9 acres opposite Paul's College of Nursing, near the New Bypass"}],
+  konni:[{t:'video',src:'land-konnimedu.mp4',poster:'land-konnimedu.jpg',cap:'7 acres near Konnimedu'}]
+};
+const lb=document.getElementById('lb'),stage=document.getElementById('lb-stage'),cap=document.getElementById('lb-cap'),count=document.getElementById('lb-count'),prev=document.getElementById('lb-prev'),next=document.getElementById('lb-next');
+let group=[],idx=0;
+function clear(){stage.querySelectorAll('video').forEach(v=>{v.pause();v.removeAttribute('src');v.load()});stage.replaceChildren()}
+function show(i){
+  idx=(i+group.length)%group.length;const m=group[idx];clear();
+  let el;
+  if(m.t==='video'){el=document.createElement('video');el.controls=true;el.playsInline=true;el.preload='auto';el.poster=m.poster;el.src=m.src}
+  else{el=document.createElement('img');el.src=m.src;el.alt=m.cap}
+  stage.append(el);cap.textContent=m.cap;
+  const many=group.length>1;prev.style.visibility=next.style.visibility=many?'visible':'hidden';
+  count.textContent=many?(idx+1)+' of '+group.length:(m.t==='video'?'Video':'Photo');
+  if(m.t==='video'){const p=el.play();if(p&&p.catch)p.catch(()=>{})}
+}
+document.querySelectorAll('[data-g]').forEach(b=>b.addEventListener('click',()=>{group=G[b.dataset.g];if(!lb.open)lb.showModal();show(+b.dataset.i)}));
+prev.addEventListener('click',()=>show(idx-1));
+next.addEventListener('click',()=>show(idx+1));
+document.getElementById('lb-x').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+lb.addEventListener('close',clear);
+lb.addEventListener('keydown',e=>{if(group.length>1&&e.key==='ArrowLeft')show(idx-1);if(group.length>1&&e.key==='ArrowRight')show(idx+1)});
+const links=[...document.querySelectorAll('.toc a')];
+const secs=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+e.target.id?'true':'false'))}})},{rootMargin:'-30% 0px -60% 0px'});
+  secs.forEach(s=>io.observe(s));
+}
+}
+</script>
+</body>
+</html>
